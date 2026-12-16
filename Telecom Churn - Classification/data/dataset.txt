@@ -1,0 +1,2 @@
+Telecom Churn Dataset
+Kaggle - https://www.kaggle.com/datasets/mnassrib/telecom-churn-datasets
